@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 test 1 
 test 2
+=======
+test1
+test2
+>>>>>>> c09aa3881633e452f828c19efeacff0bda67fde0
