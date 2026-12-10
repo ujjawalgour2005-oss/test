@@ -1,0 +1,2 @@
+This is my remote commit.
+Learning Git Rebase.
